@@ -18,6 +18,7 @@ Feel free to ask questions!
 -Yumeships & sharing stats ~ TFC-Jester(non-sharing/DNI AT ALL!), ADWD-Casper(Sharing), TM-Pukasi(Hyper-sharing), BTD-Farz Murphy(non-sharing), CA-Twinkle & Wiggly(Mirror-Sharing), Oka Ruto(VERY Selective-Sharing)-
 
 -Extra? ~ We are a medically recognized system! We have 50+ recorded headmates, Please be respectful.-
+
 Do NOT say that you wish to be a system or that it's cool. It is a serious mental disorder formed from severe repeated trauma that effects the daily life.
 
 NOTE!
